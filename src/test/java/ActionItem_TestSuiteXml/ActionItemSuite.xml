@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Action Item Suite" parallel="none">
+    <test name="Multiple Tests">
+        <classes>
+            <class name="ActionItem_TestSuiteXml.TC1_UHCPlanByZipcode" />
+            <class name="ActionItem_TestSuiteXml.TC2_uhcNoCoverageAvailable"></class>
+        </classes>
+    </test>
+</suite>
